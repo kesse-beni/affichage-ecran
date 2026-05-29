@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Écran d'Affichage Dynamique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Structure principale en grille -->
+    <div class="dashboard">
+        
+        <!-- Bloc Haut : Titre et Horloge -->
+        <header class="widget header-widget">
+            <h1>🤖 INFO ÉCRAN</h1>
+            <div id="clock">00:00:00</div>
+        </header>
+
+        <!-- Bloc Central Gauche : Contenu principal -->
+        <main class="widget main-widget">
+            <h2>Annonce Principale</h2>
+            <p id="main-message">Chargement des informations en cours...</p>
+        </main>
+
+        <!-- Bloc Central Droite : Météo / Infos secondaires -->
+        <aside class="widget side-widget">
+            <h2>Météo</h2>
+            <div id="weather">☀️ 24°C</div>
+        </aside>
+
+    </div>
+
+    <!-- Bandeau Défilant tout en bas -->
+    <div class="ticker-container">
+        <div class="ticker-text" id="ticker-messages">
+            📢 ALERTE INFO : Bienvenue sur notre écran d'affichage dynamique • Les données s'actualisent automatiquement sans recharger la page • Bonne journée !
+        </div>
+    </div>
+
+    <script href="script.js"></script>
+</body>
+</html>
